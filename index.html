@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Surprise ❤️</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #080608;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .container {
+      text-align: center;
+      padding: 25px;
+      max-width: 650px;
+      animation: appear 1.5s ease;
+      z-index: 2;
+    }
+
+    .small-text {
+      color: #c17b8e;
+      font-size: 12px;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      margin-bottom: 30px;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(32px, 6vw, 52px);
+      font-weight: 500;
+      line-height: 1.4;
+      margin-bottom: 20px;
+    }
+
+    h1 span {
+      color: #d85b78;
+      font-style: italic;
+    }
+
+    .subtitle {
+      color: #a69ba0;
+      font-size: 14px;
+      font-weight: 300;
+      margin-bottom: 45px;
+    }
+
+    .yes-button {
+      display: inline-block;
+      text-decoration: none;
+      color: white;
+      background: linear-gradient(135deg, #a52e50, #6e1935);
+      padding: 16px 48px;
+      border-radius: 50px;
+      font-size: 14px;
+      letter-spacing: 1px;
+      transition: 0.35s ease;
+      box-shadow: 0 0 25px rgba(190, 48, 87, 0.2);
+    }
+
+    .yes-button:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 0 35px rgba(220, 65, 110, 0.5);
+    }
+
+    .heart {
+      position: fixed;
+      color: #a52e50;
+      opacity: 0.25;
+      animation: float 7s infinite ease-in-out;
+      pointer-events: none;
+    }
+
+    .heart:nth-child(1) {
+      top: 15%;
+      left: 15%;
+      font-size: 22px;
+    }
+
+    .heart:nth-child(2) {
+      bottom: 18%;
+      right: 15%;
+      font-size: 30px;
+      animation-delay: 2s;
+    }
+
+    .heart:nth-child(3) {
+      top: 25%;
+      right: 20%;
+      font-size: 15px;
+      animation-delay: 4s;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 500px) {
+      .subtitle { font-size: 12px; }
+      .yes-button { padding: 15px 38px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="heart">♥</div>
+  <div class="heart">♥</div>
+  <div class="heart">♥</div>
+
+  <main class="container">
+
+    <p class="small-text">A LITTLE SURPRISE</p>
+
+    <h1>
+      Do you want to know<br>
+      my <span>favourite flower?</span>
+    </h1>
+
+    <p class="subtitle">
+      I have something special to show you...
+    </p>
+
+    <a href="love-flower-standalone.html" class="yes-button">
+      YES! ♥
+    </a>
+
+  </main>
+
+</body>
+</html>
